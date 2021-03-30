@@ -23,3 +23,32 @@ It’s main aim  is to  provide following features:-
 • Smart delivery system providing a helping facility to improve the quality of the delivery services customers can simply do registration and place an order for their desired food.
  
 The proposed system  consists of two part  one web Application computer and also mobile Application. The mobile  Application is  developed for both  android and ios platform. The working procedure is like a customer downloads the app and selects the food item and places an order. Then  the  order will  be sent forward, the manager of the restaurant is able to manage the information details and  status  of the  order.  The  customer will receive the hot meal or food item for which to place the order. This Application is designed for both the customer and restaurant owners. For the user area they can view and menu and select different types of dishes
+
+## Software Requirements Specification
+### Functional Requirements:
+1.  Advanced, mobile-first approach (UI and UX): It's necessary to use utilities that collect user metrics: the duration of the interaction with the app, which screens the user visited, when, and how the session was completed, which buttons were pressed, and many more. Moreover, all changes in the interface should be tested on small focus groups, collecting statistics, and process feedback.
+ 
+2. Order status: Get information about the order status in real-time (accepted, prepared, courier on the way).
+ 
+3. Quick search by dishes and restaurants: With the ability to access user location to order any meal from the nearest restaurant in a short time.
+4.First-line support: It's important to don't neglect the value of the support that handles orders, complaints, delivery problems.
+
+### Non-Functional Requirements:
+1. Application's behavior: Logging everything that happens in the system: incoming and outgoing traffic, algorithm arguments, conditions, and received results. Here can be used a single ID for the series of logs to tie them to the same long-term operation. All this will help to understand the application's behavior and diagnose the problems.
+
+2. Maintain and actualize the documentation: Rules and practices gained in the process that will be very useful for developers and will help to avoid inconsistencies.
+
+### Software and Hardware Requirements:
+### Software requirements: NodeJs, Android Studio or VS Code
+
+Hardware requirements: Ram required- 8GB or above
+                                           Processor- core i5 or above
+
+### Technology Used:
+ReactNative, Firebase, Javascript
+
+### Requirements to run the application:
+Any mobile device running on android or ios
+
+## Conclusion and future work
+This paper presents all the proposed systems related to the food delivery, food ordering and food delivery applications. But in all these proposed systems there are a lot of drawbacks. In conventional systems, waiters take orders from customers  and  write down on the  paper then send to the kitchen  for  further  processing. To cover the limitations of conventional paper based systems, a personal digital assistant system, multi touch screen technology system has been introduced which enables users to use that touch screen for ordering food. Then a wireless food ordering system comes which  also enables the customer to get  a real-time feedback. This system changed to a mobile food ordering and delivery process but there are still some limitations and usability issues. Now we are going to develop a Usable food delivery application according to the current customer needs and also to fulfill all the available usability issues in these systems.
