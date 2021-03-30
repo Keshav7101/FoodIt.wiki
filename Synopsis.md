@@ -39,10 +39,12 @@ The proposed system  consists of two part  one web Application computer and also
 2. Maintain and actualize the documentation: Rules and practices gained in the process that will be very useful for developers and will help to avoid inconsistencies.
 
 ### Software and Hardware Requirements:
-### Software requirements: NodeJs, Android Studio or VS Code
+### Software requirements: 
+NodeJs, Android Studio or VS Code
 
-Hardware requirements: Ram required- 8GB or above
-                                           Processor- core i5 or above
+### Hardware requirements: 
+Ram required- 8GB or above
+Processor- core i5 or above
 
 ### Technology Used:
 ReactNative, Firebase, Javascript
